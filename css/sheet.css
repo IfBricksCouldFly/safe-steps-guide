@@ -1,0 +1,25 @@
+.sheetbar { display: flex; gap: .6rem; max-width: 40rem; margin: 0 auto; padding: .8rem 1.1rem 0; }
+.sheetbar .btn { min-height: 56px; }
+.sheet { max-width: 46rem; }
+.sheet h1 { font-size: 1.7em; margin-top: .3em; }
+.sheet .for { font-weight: 400; }
+.sheet .lead { font-size: 1.1em; }
+.big-steps { padding-left: 1.3em; } .big-steps li { margin-bottom: .45em; }
+.nums { width: 100%; border-collapse: collapse; }
+.nums th, .nums td { text-align: left; padding: .45em .3em; border-bottom: 1px solid #999; vertical-align: top; }
+.nums th span { display: block; font-weight: 400; font-size: .8em; }
+.nums td a { font-size: 1.2em; font-weight: 700; white-space: nowrap; color: #000; text-decoration: none; }
+.never { border: 3px solid #000; border-radius: 10px; padding: 0 .9em .4em; margin-top: 1em; }
+.never h2 { margin-top: .5em; }
+.foot { font-size: .8em; margin-top: .8em; }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  .noprint { display: none !important; }
+  body.sheet-page { font-size: 15pt; line-height: 1.3; background: #fff; color: #000; }
+  .sheet { max-width: none; padding: 0; }
+  .sheet h1 { font-size: 24pt; margin: 0 0 6pt; }
+  .sheet h2 { font-size: 17pt; margin: 8pt 0 4pt; }
+  .big-steps li { margin-bottom: 2pt; }
+  .nums th, .nums td { padding: 3pt 2pt; }
+  a { color: #000; }
+}
